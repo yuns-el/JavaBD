@@ -1,0 +1,4 @@
+2026-03-18 08:40:12 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "INSERT INTO USERS (username, email) VALUES ('Maria', maria[*]@example.com)"; se esperaba "(, ., [, ::, AT, FORMAT, *, /, %, +, -, ||, NOT, IS, ILIKE, REGEXP, AND, OR, ,, )"
+Syntax error in SQL statement "INSERT INTO USERS (username, email) VALUES ('Maria', maria[*]@example.com)"; expected "(, ., [, ::, AT, FORMAT, *, /, %, +, -, ||, NOT, IS, ILIKE, REGEXP, AND, OR, ,, )"; SQL statement:
+INSERT INTO USERS (username, email) VALUES ('Maria', maria@example.com) [42001-214]
